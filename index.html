@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clear Creek Landscapes</title>
+  <meta name="description" content="Professional landscaping, yard care, and outdoor design services." />
+  <meta name="author" content="Abbi Hales" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Chango&family=Geist:wght@100..900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Quicksand:wght@300..700&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto+Slab:wght@100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+<!-- Styles -->
+  <link rel="stylesheet" href="css/styles.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="manifest" href="site.webmanifest" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div id="headerWrapper">
+    <header>
+      <img
+        src="images/clearlandscaping.png"
+        srcset="images/clearlandscaping.png, images/clearlandscaping.png, images/clearlandscaping.png3x"
+        width="427"
+        height="119"
+        alt="ClearCreek Landscapes logo"
+      />
+      <a id="phoneNumber" href="tel:1234567890">Our Number:  (318) 433-7890</a>
+      <button id="theButton"></button>
+    </header>
+  </div>
+  
+
+
+  <!-- NAVIGATION -->
+  <div id="navWrapper">
+    <nav>
+      <ul id="theNav">
+        <li class="#"><a href="#">Home</a></li>
+        <li><a href="active">Services</a></li>
+
+        <li class="parent">
+          <a href="#">Projects</a>
+          <ul>
+            <li><a href="#">Recent Yards</a></li>
+            <li><a href="#">Before & After</a></li>
+            <li><a href="#">Design Plans</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div id="mainWrapper">
+    <main>
+
+      <h1>Welcome to ClearCreek Landscapes</h1>
+      <h2>Your yard, professionally designed and beautifully maintained.</h2>
+
+      <!-- HERO SLIDER -->
+      <div class="swiper hero-slider">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <img src="images/purpleflowers.jpg" alt="purple flowers landscaping" />
+            <div class="slide-text">
+              <h1>Transform Your Yard Today</h1>
+              
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <img src="images/cement2.jpg" alt="fresh green lawn" />
+            <div class="slide-text">
+              <h1>Green Lawns, Happy Clients</h1>
+             
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <img src="images/darkgreen.webp" alt="garden installation" />
+            <div class="slide-text">
+              <h1>Create Your Dream Garden</h1>
+            
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination"></div>
+      </div>
+
+      <!-- SERVICES -->
+      <h2>Our Services</h2>
+      <div class="chaliceParent">
+
+        <section>
+          <img src="images/maintenance.jpg" alt="yard maintenance" />
+          <p>Yard Maintenance</p>
+        </section>
+
+        <section>
+          <img src="images/green.jpg" alt="landscape design" />
+          <p>Landscape Design</p>
+        </section>
+
+        <section>
+          <img src="images/garden.jpg" alt="garden installation" />
+          <p>Garden Installation</p>
+        </section>
+
+        <section>
+          <img src="images/seasonal.jpg" alt="yard cleanup" />
+          <p>Seasonal Cleanup</p>
+        </section>
+
+      </div>
+
+      <!-- TESTIMONIALS -->
+      <h2 class="testimonyH">Client Testimonials</h2>
+      <div class="testimonyParent">
+
+        <section>
+          <h3>Sarah M.</h3>
+          <img src="images/profile1.jpg" alt="client portrait" />
+          <p>
+            "ClearCreek completely transformed our yard! Their team was fast,
+            friendly, and professional. Highly recommend!"
+          </p>
+        </section>
+
+        <section>
+          <h3>Daniel R.</h3>
+          <img src="images/profile3.avif" alt="client portrait" />
+          <p>
+            "They took our plain backyard and turned it into a space we love.
+            Amazing attention to detail!"
+          </p>
+        </section>
+
+      </div>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="footerWrapper">
+    <p>&copy; <span id="year">x</span> • Abbi Hales</p>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="js/scripts.js"></script>
+
+</body>
+</html>
